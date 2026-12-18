@@ -4,7 +4,7 @@
 [![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![License](https://img.shields.io/badge/License-Proprietary-red)]()
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ddb484d-dd9d-4c13-b36e-a7061e724906" />
+<img width="960" alt="Livadi dashboard with quick actions, revenue targets and project progress" src="screenshots/01_dashboard.png" />
 
 ## 🚀 Overview
 
@@ -12,9 +12,7 @@ A multi-module **Enterprise Operations Management System**, designed and built a
 
 Built for the **German-speaking market** (default UI: **Deutsch**, plus **Türkçe** and **English**), with EUR-ready CRM, configurable sales pipelines, and GDPR-conscious security practices.
 
-> Screenshots below show the current version with **demo data**.
-
-<img width="800" alt="Dashboard" src="screenshots/01_dashboard.jpg" />
+> The images show the English interface from the **Livadi ERP & CRM** product tour with demo data.
 
 ---
 
@@ -29,6 +27,8 @@ The command center of the application — real-time KPIs and operational visibil
 * **Activity Feed:** Chronological log of task and project changes.
 * **CRM Summary Row:** Pipeline value, unattended leads, link to sales dashboard.
 
+<img width="960" alt="Livadi dashboard in dark mode" src="screenshots/02_dashboard-dark.png" />
+
 ---
 
 ### 🚀 Strategic Project Portfolio & Visual Kanban
@@ -38,8 +38,6 @@ Seamless transition from portfolio overview to granular project control.
 * **Portfolio Management:** All company projects with creator, dates, and quick actions.
 * **Project 360° View:** Tasks, documents, team members, and linked CRM deals.
 * **Drag-and-Drop Kanban:** Move cards between status columns per project.
-
-<img width="800" alt="Project Kanban board" src="screenshots/03_project_kanban.jpg" />
 
 ---
 
@@ -52,7 +50,7 @@ Full-scale task management beyond simple to-do lists.
 * **Subtasks, Comments & Files:** Collaboration on the task detail page.
 * **Status Workflow:** Open → In Progress → Waiting for Customer → Completed.
 
-<img width="800" alt="Task board" src="screenshots/02_task_board.jpg" />
+<img width="960" alt="Kanban task board with a floor plan awaiting customer approval" src="screenshots/03_task-board.png" />
 
 ---
 
@@ -70,13 +68,11 @@ End-to-end customer relationship and revenue tracking — designed for B2B sales
 * **Integrations:** Web-to-Lead API, UTM capture, automatic lead routing rules.
 * **Workflow Automation:** Qualify tasks, won-deal follow-ups, unattended-lead filters.
 
-<img width="800" alt="CRM sales pipeline" src="screenshots/04_crm_pipeline.jpg" />
+<img width="960" alt="New sales opportunity with a customer, value and pipeline stage" src="screenshots/06_crm-deal.png" />
 
-<img width="800" alt="Sales dashboard" src="screenshots/05_sales_dashboard.jpg" />
+<img width="960" alt="Quote editor calculating VAT and the total from line items" src="screenshots/07_quote.png" />
 
-<img width="800" alt="Customers" src="screenshots/06_customers.jpg" />
-
-<img width="800" alt="Quote editor" src="screenshots/07_new_offer.jpg" />
+<img width="960" alt="Sales dashboard showing deal values and counts by stage" src="screenshots/08_sales-dashboard.png" />
 
 ---
 
@@ -89,7 +85,7 @@ Operational time recording for payroll and capacity planning.
 * **Weekly Overview & Overtime:** Hours vs. daily target, monthly totals.
 * **Admin Team View:** See who is currently working (manager overview).
 
-<img width="800" alt="Time tracking" src="screenshots/08_time_tracking.jpg" />
+<img width="960" alt="Weekly timesheet with clock-in, clock-out and leave controls" src="screenshots/05_time-tracking.png" />
 
 ---
 
@@ -100,6 +96,8 @@ Centralized wiki / knowledge base for procedures and project docs.
 * **Rich-Text Editor:** Create and edit internal documentation.
 * **Search & Favorites:** Fast retrieval across the document library.
 * **Role-Based Access:** Visibility tied to user roles and project membership.
+
+<img width="960" alt="Document templates for reports, board resolutions and meeting agendas" src="screenshots/04_documents.png" />
 
 ---
 
@@ -204,4 +202,4 @@ Users learn the system by doing — not just reading.
 
 ---
 
-*© Osman Ertuğrul Kestioğlu — All rights reserved. Screenshots are watermarked and may not be reused without permission.*
+*© Osman Ertuğrul Kestioğlu — All rights reserved. Product images may not be reused without permission.*
