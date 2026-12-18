@@ -4,7 +4,7 @@
 [![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![License](https://img.shields.io/badge/License-Proprietary-red)]()
 
-**[▶ Watch the Livadi ERP & CRM product film · 1:17](https://raw.githubusercontent.com/Zenroin/Project-Management/main/videos/Livadi-Product-Film-V4.mp4)**
+**[↓ Livadi ERP & CRM product film · MP4 · 1:17 · 39 MB](https://raw.githubusercontent.com/Zenroin/Project-Management/main/videos/Livadi-Product-Film-V4.mp4)**
 
 <a href="https://raw.githubusercontent.com/Zenroin/Project-Management/main/videos/Livadi-Product-Film-V4.mp4">
   <img width="960" alt="Livadi dashboard with quick actions, revenue targets and project progress" src="screenshots/01_dashboard.png" />
