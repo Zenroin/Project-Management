@@ -4,6 +4,8 @@
 [![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![License](https://img.shields.io/badge/License-Proprietary-red)]()
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ddb484d-dd9d-4c13-b36e-a7061e724906" />
+
 ## 🚀 Overview
 
 A multi-module **Enterprise Operations Management System**, designed and built as a solo freelance project for a company in Germany. It unifies **project delivery**, **CRM & sales**, **HR operations**, **document management**, and **corporate governance** in a single, secure platform.
